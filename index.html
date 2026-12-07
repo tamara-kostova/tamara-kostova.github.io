@@ -6,17 +6,17 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="alternate icon" type="image/png" href="/favicon.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#efe9df" />
+  <meta name="theme-color" content="#efe1ce" />
   <script>
-    // Resolve the theme before first paint, otherwise a dark-mode visitor gets a flash of
-    // parchment. An explicit choice wins over the OS preference; ThemeToggle keeps both
-    // the attribute and the stored value in sync from here on.
+    // Resolve the theme and palette before first paint, otherwise the page flashes the
+    // default colours. An explicit choice wins over the OS preference; ThemeToggle keeps the
+    // attributes, the stored values and the theme-color meta in sync from here on.
     (function () {
-      var stored = null;
-      try { stored = localStorage.getItem('theme'); } catch (e) { /* private mode */ }
-      var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = null, palette = null;
+      try { theme = localStorage.getItem('theme'); palette = localStorage.getItem('palette'); } catch (e) { /* private mode */ }
+      var dark = theme ? theme === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
       document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-      document.querySelector('meta[name="theme-color"]').content = dark ? '#1c1411' : '#efe9df';
+      document.documentElement.dataset.palette = palette || 'plum';
     })();
   </script>
   <title>Tamara Kostova - AI Software Engineer</title>
@@ -71,10 +71,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,400&family=Syne:wght@500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,300..600,0..100,0..1&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,400&display=swap"
     rel="stylesheet" />
-  <script type="module" crossorigin src="/assets/index-BE9I460C.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-YCVJJFCI.css">
+  <script type="module" crossorigin src="/assets/index-CH4YzXqh.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DD6A7Afq.css">
 </head>
 
 <body>
